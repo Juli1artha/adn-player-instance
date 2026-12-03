@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "discovery-media-player": "0.1.187"
+    "discovery-media-player": "0.1.188"
   },
   "scripts": {
     "verifier-contrat": "node verifier-contrat.mjs"
